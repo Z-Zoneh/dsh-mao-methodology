@@ -1,0 +1,50 @@
+{
+  "name": "dsh-mao-methodology",
+  "version": "1.0.0",
+  "description": "A methodology toolbox distilled from Mao Zedong's selected works: locate the principal contradiction, rank conflicts, decide what defines a thing's nature, run force comparisons, judge stages and tempo — a DeepSeek Harness bundle.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "skill",
+    "methodology",
+    "contradiction",
+    "analysis"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "SKILL.md",
+    "references",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Z-Zoneh/dsh-mao-methodology.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Z-Zoneh/dsh-mao-methodology/issues"
+  },
+  "homepage": "https://github.com/Z-Zoneh/dsh-mao-methodology#readme"
+}
